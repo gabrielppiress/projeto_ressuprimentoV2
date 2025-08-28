@@ -1,0 +1,594 @@
+/* ====== CONTAINER LOGIN ====== */
+.login-container {
+    max-width: 380px;
+    margin: 60px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/*que bom */
+.login-container h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #4682B4;
+    font-size:25px;
+}
+
+.login-container p {
+    font-size: 14px;
+    color: #4682B4;
+    margin-bottom: 20px;
+    font-size:19px;
+}
+
+/* ====== FORM LOGIN ====== */
+.login-form input, .cadastro-form input {
+    width: 95%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #000000;               
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+.senha-box {
+    position: relative;
+   
+}
+
+.senha-box input {
+    width: 87.4%;
+    padding-right: 40px;
+    
+}
+
+.toggle-senha {
+    position: absolute;
+    right: 10px;
+    top: 30%;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* ====== LINKS ====== */
+.link-senha {
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+    float: right;
+    margin-bottom: 15px;
+}
+
+.link-senha:hover {
+    text-decoration: underline;
+}
+
+/* ====== BOTÕES ====== */
+.btn-saida {
+    width: 100%;
+    padding: 12px;
+    background: #d00;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.btn-entrada {
+    width: 100%;
+    padding: 12px;
+    background: rgb(81, 255, 0);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+
+.btn-branco {
+    width: 100%;
+    padding: 12px;
+    background: white;
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+    border: 2px solid #d00;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+
+.btn-entrar{
+    width: 100%;
+    padding: 12px;
+    background: #4682B4;
+    color:rgb(255, 255, 255);;
+    font-weight: bold;
+    border: 2px solid #C0C0C0;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.btn-criarconta{
+    width: 100%;
+    padding: 12px;
+    background: #4682B4;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: 2px solid #C0C0C0;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.btn-instrucao{
+    width: 100%;
+    padding: 12px;
+    background: #4682B4;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: 2px solid #C0C0C0;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.btn-voltarlogin{
+    width: 100%;
+    padding: 12px;
+    background: #4682B4;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: 2px solid #C0C0C0;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.btn-vermelho{
+    width: 100%;
+    padding: 12px;
+    background: #4682B4;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: 2px solid #C0C0C0;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.btn-branco{
+    width: 100%;
+    padding: 12px;
+    background: #4682B4;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: 2px solid #C0C0C0;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+/* ====== MENSAGENS ====== */
+.mensagem {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+/* ====== ALERTA DE PRODUTOS ====== */
+.alert-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5f9ff;
+    padding: 20px;
+}
+
+.alert-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    padding: 30px;
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+    animation: fadeInUp 0.8s ease forwards;
+    transform: translateY(30px);
+    opacity: 0;
+}
+
+.alert-title {
+    font-size: 24px;
+    color: #d9534f;
+    margin-bottom: 20px;
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+.alert-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    text-align: left;
+}
+
+.alert-item {
+    background: #fff5f5;
+    border-left: 5px solid #d9534f;
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    animation: slideIn 0.6s ease forwards;
+    opacity: 0;
+}
+
+.alert-item:nth-child(1) { animation-delay: 0.2s; }
+.alert-item:nth-child(2) { animation-delay: 0.4s; }
+.alert-item:nth-child(3) { animation-delay: 0.6s; }
+
+.product-name {
+    font-weight: bold;
+    color: #b52b27;
+}
+
+.product-status {
+    display: block;
+    font-size: 14px;
+    color: #444;
+    margin-top: 4px;
+}
+
+.min-info {
+    font-style: italic;
+    color: #777;
+}
+
+.alert-ok {
+    color: #3c763d;
+    background: #e6ffed;
+    border: 1px solid #c1e2c3;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    animation: fadeIn 1s ease forwards;
+}
+
+.alert-actions {
+    margin-top: 20px;
+}
+
+.btn-voltar {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #4682B4;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-voltar:hover {
+    background: #36648b;
+    transform: scale(1.05);
+}
+
+/* ====== ANIMAÇÕES ====== */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); color: #ff0000; }
+    100% { transform: scale(1); }
+}
+/* ====== ESTOQUE ATUAL ====== */
+.estoque-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5f9ff;
+    padding: 20px;
+}
+
+.estoque-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    padding: 25px;
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    animation: fadeInUp 0.8s ease forwards;
+    transform: translateY(30px);
+    opacity: 0;
+}
+
+.estoque-title {
+    font-size: 26px;
+    color: #4682B4;
+    margin-bottom: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* ====== TABELA ====== */
+.estoque-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 12px;
+    animation: fadeIn 1s ease forwards;
+}
+
+.estoque-tabela th {
+    background: #4682B4;
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.estoque-tabela td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.estoque-tabela tr:hover {
+    background: #f1f7ff;
+    transform: scale(1.01);
+    transition: 0.3s ease;
+}
+
+/* ====== STATUS ====== */
+.baixo-estoque {
+    background: #fff5f5;
+    color: #b52b27;
+    font-weight: bold;
+    animation: shake 0.6s ease-in-out;
+}
+
+.ok-estoque {
+    background: #f9fff9;
+    color: #2f7d32;
+    font-weight: bold;
+}
+
+/* ====== BOTÃO VOLTAR ====== */
+.estoque-actions {
+    margin-top: 15px;
+}
+
+.btn-voltar {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #4682B4;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 15px;
+}
+
+.btn-voltar:hover {
+    background: #36648b;
+    transform: scale(1.05);
+}
+
+/* ====== ANIMAÇÕES ====== */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-4px); }
+    50% { transform: translateX(4px); }
+    75% { transform: translateX(-4px); }
+    100% { transform: translateX(0); }
+}
+/* =========================
+   ESTILOS GERAIS
+========================= */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f9fafb;
+    margin: 0;
+    padding: 0;
+    color: #1f2937;
+}
+
+h2, h3, h4 {
+    font-weight: 600;
+    margin: 0 0 12px 0;
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+.header {
+    background: #2563eb;
+    color: #fff;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.header strong {
+    font-size: 18px;
+}
+
+.nav-links a {
+    color: #fff;
+    margin-left: 16px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+.nav-links a:hover {
+    text-decoration: underline;
+    opacity: 0.9;
+}
+
+/* =========================
+   CONTAINER / LAYOUT
+========================= */
+.container {
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+/* =========================
+   CARDS DE PRODUTO
+========================= */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+/* Status */
+.card.normal {
+    border-left: 6px solid #22c55e;
+}
+.card.warning {
+    border-left: 6px solid #eab308;
+}
+.card.critical {
+    border-left: 6px solid #ef4444;
+}
+
+/* =========================
+   CAIXA DE ALERTA DE AÇÃO
+========================= */
+.action-needed {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+.action-needed.critical {
+    background: #fef2f2;
+    border: 1px solid #ef4444;
+    color: #b91c1c;
+}
+.action-needed.warning {
+    background: #fffbeb;
+    border: 1px solid #facc15;
+    color: #92400e;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+button, .btn-saida, .btn-entrada {
+    border: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-saida {
+    background: #ef4444;
+    color: #fff;
+}
+.btn-saida:hover {
+    background: #dc2626;
+    transform: scale(1.05);
+}
+
+.btn-entrada {
+    background: #22c55e;
+    color: #fff;
+}
+.btn-entrada:hover {
+    background: #16a34a;
+    transform: scale(1.05);
+}
+
+ 
+
+/* =========================
+   RESUMO
+========================= */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.summary .box {
+    background: #fff;
+    padding: 14px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+.summary .box div:first-child {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
